@@ -1,0 +1,25 @@
+# Surumlu dosya adlari (Vite hash'li): bir yil, degismez
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Arama indeksi parcalari: bir gun; service worker ayrica gunceller
+/idx/*
+  Cache-Control: public, max-age=86400
+
+# Kitaplar ve kapaklar degismez; tarayicida uzun sure kalsin
+/pdf/*
+  Cache-Control: public, max-age=604800, immutable
+
+/kapak/*
+  Cache-Control: public, max-age=604800, immutable
+
+# Ikon ve gorseller
+/img/*
+  Cache-Control: public, max-age=604800
+
+# Service worker ve manifest her zaman tazelenmeli
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
