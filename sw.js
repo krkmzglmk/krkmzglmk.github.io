@@ -3,7 +3,7 @@
  * Uygulama kabugunu ve arama indeksini onbellege alir; PDF/video R2'den
  * dogrudan (Range ile) akar, bu yuzden onlara dokunmaz.
  */
-const SURUM = "bbm-v3";
+const SURUM = "bbm-v4";
 const KABUK = ["/", "/manifest.webmanifest"];
 
 self.addEventListener("install", (olay) => {
