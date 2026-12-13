@@ -1,9 +1,9 @@
-/**
+﻿/**
  * BizBirizMuhammediyiz - service worker
  * Uygulama kabugunu ve arama indeksini onbellege alir; PDF/video GitHub
  * Releases'ten (Worker uzerinden, Range ile) akar, bu yuzden onlara dokunmaz.
  */
-const SURUM = "bbm-v13";
+const SURUM = "bbm-v14";
 const KABUK = ["/", "/manifest.webmanifest"];
 
 self.addEventListener("install", (olay) => {
